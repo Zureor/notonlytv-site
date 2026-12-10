@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "vastTagUrl": null,
+  "bannerHtml": null,
+  "videoAdIntervalMinutes": 30,
+  "bannerRefreshSeconds": 60
+}
