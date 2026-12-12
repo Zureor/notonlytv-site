@@ -2,31 +2,55 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Account – NotOnlyTV</title>
+<title>Your account – NotOnlyTV</title>
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="account">
-<div class="wrap">
-<header><a class="logo" href="./">NotOnly<span>TV</span></a><nav><a href="account.html">Account</a><a href="tv.html">Sign in a TV</a></nav></header>
-<section class="doc form">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid" id="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/owl-96.webp" alt="" width="34" height="34"><span>NotOnly<b>TV</b></span></a>
+    <ul>
+      <li><a href="./#devices">Devices</a></li>
+      <li><a href="./#how">How it works</a></li>
+      <li><a href="./#plans">Plans</a></li>
+      <li><a href="account.html" aria-current="page">Account</a></li>
+    </ul>
+    <a class="btn sm ghost" href="tv.html">Sign in a TV</a>
+  </div>
+</header>
+<main id="main" class="auth">
+  <div class="wrap">
+    <div>
 <h1>Your account</h1>
-<p id="msg" class="msg"></p>
+<p id="msg" class="msg" role="status"></p>
 <div class="needs-account">
 <dl class="facts"><dt>Email</dt><dd id="email">…</dd><dt>Plan</dt><dd id="plan">…</dd><dt>IPTV login</dt><dd id="iptv">…</dd></dl>
-<p id="unverified" class="muted" hidden>We couldn't reach the provider to check this login. Your TV will check it when it signs in.</p>
+<p id="unverified" class="warn" hidden>We couldn't reach the provider to check this login. Your TV will check it when it signs in.</p>
 <h2>IPTV login</h2>
-<p class="muted">The username and password from your IPTV provider. Your password is stored encrypted and only sent to your own TVs.</p>
+<p class="intro">The username and password from your IPTV provider. Your password is stored encrypted and only sent to your own TVs.</p>
 <form id="f">
 <label>IPTV username <input id="iuser" autocomplete="off" required></label>
 <label>IPTV password <input id="ipass" type="password" autocomplete="off" required></label>
-<button>Save IPTV login</button>
+<button class="btn">Save IPTV login</button>
 </form>
-<p id="imsg" class="msg"></p>
-<p><a href="tv.html">Sign in a TV</a> · <button type="button" id="signout" class="link">Sign out</button></p>
+<p id="imsg" class="msg" role="status"></p>
+<div class="formlinks"><a href="tv.html">Sign in a TV</a><button type="button" id="signout" class="linkbtn">Sign out</button></div>
 </div>
-</section>
-<footer><a href="privacy.html">Privacy policy</a> © 2026 NotOnlyTV</footer>
-</div>
+    </div>
+    <div class="art" aria-hidden="false"><figure class="tvset" style="margin:0"><div class="bezel"><div class="screen" role="img" aria-label="Example of the TV sign-in code screen"><div class="codeui" aria-hidden="true">
+<p class="k">Sign in to NotOnlyTV</p><p>On your phone or computer, go to <b>notonlytv.ev1shoaib.com/tv</b> and enter</p><p class="c">K7QM-4XRB</p></div></div></div><div class="stand"></div></figure><p>To add a TV, open NotOnlyTV on it and enter the code it shows on Sign in a TV.</p></div>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/owl-96.webp" alt="" width="34" height="34"><span>NotOnly<b>TV</b></span></a>
+    <nav aria-label="Footer"><a href="signin.html">Sign in</a><a href="signup.html">Create account</a><a href="tv.html">Sign in a TV</a><a href="privacy.html">Privacy</a><a href="app-ads.txt">app-ads.txt</a></nav>
+    <p class="note">© 2026 NotOnlyTV. NotOnlyTV is only a player. It doesn't provide channels; you need your own IPTV subscription.</p>
+  </div>
+</footer>
 <script type="module" src="js/pages.js"></script>
 </body>
 </html>

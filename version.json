@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "2.0.0",
-  "apk": "https://github.com/Zureor/notonlytv-site/releases/download/v2.0.0/NotOnlyTV-2.0.0.apk",
-  "sha256": "f56f21465e746b428f1b67a7b9d43a0a81911ff28f8b6773f42fdb9a5b0cf219",
-  "notes": "Movies and series, continue watching, TV guide grid, reminders, subtitles and audio picker, channel group editing, in-app updates."
+  "versionCode": 4,
+  "versionName": "2.1.0",
+  "apk": "https://github.com/Zureor/notonlytv-site/releases/download/v2.1.0/NotOnlyTV-2.1.0.apk",
+  "sha256": "fc46fab378a52a770a52054753658784895081db125b87962acb48e643de1cf2",
+  "notes": "New look for TV: menu rail, categories beside the channel list, now-playing preview. Channel and movie lists open instantly after the first load. Clearer loading and error messages."
 }

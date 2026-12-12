@@ -38,7 +38,8 @@ async function main() {
     say("msg", "Accounts aren't available yet.");
     return;
   }
-  const { createClient } = await import("https://esm.sh/@supabase/supabase-js@2.120.0");
+  // local copy, not a CDN: no third-party code runs on pages where people type passwords
+  const { createClient } = await import("../vendor/supabase-js-2.120.0.mjs");
   const sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
   const { data: { session } } = await sb.auth.getSession();
 

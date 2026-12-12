@@ -2,38 +2,191 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NotOnlyTV – Live TV for Android TV</title>
-<meta name="description" content="NotOnlyTV is a fast live TV app for Android TV and Google TV, built for the remote.">
+<title>NotOnlyTV – every channel, every screen</title>
+<meta name="description" content="NotOnlyTV plays the live channels, movies and series from your IPTV subscription, with a real TV guide. Free on Android TV, Google TV and Fire TV. Mac, iPad and iPhone coming.">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/inter.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<div class="wrap">
-<header><a class="logo" href="./">NotOnly<span>TV</span></a><nav><a href="#install">Install</a><a href="signin.html">Sign in</a><a href="signup.html">Sign up</a></nav></header>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/owl-96.webp" alt="" width="34" height="34"><span>NotOnly<b>TV</b></span></a>
+    <ul>
+      <li><a href="#devices">Devices</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#plans">Plans</a></li>
+      <li><a href="signin.html">Sign in</a></li>
+    </ul>
+    <a class="btn sm" data-apk href="https://github.com/Zureor/notonlytv-site/releases/download/v2.1.0/NotOnlyTV-2.1.0.apk">Download</a>
+  </div>
+</header>
+
+<main id="main">
 <section class="hero">
-<h1>Live TV, movies and series, made for the remote.</h1>
-<p class="lead">NotOnlyTV is a TV app for Android TV and Google TV: live channels, movies and series. Sign in with your NotOnlyTV account and start watching.</p>
-<a class="btn" href="https://github.com/Zureor/notonlytv-site/releases/download/v2.0.0/NotOnlyTV-2.0.0.apk">Download for Android TV <small>· v2.0.0</small></a>
+  <div class="wrap">
+    <div>
+      <h1><span class="w" style="--d:0">Every</span> <span class="w" style="--d:1">channel.</span><br><span class="w" style="--d:2">Every</span> <em class="w" style="--d:3">screen.</em></h1>
+      <p class="lede" style="--d:5">NotOnlyTV plays the live channels, movies and series from your IPTV subscription, with a real TV guide. Free, built for the remote.</p>
+      <div class="cta" style="--d:6">
+        <a class="btn" data-apk href="https://github.com/Zureor/notonlytv-site/releases/download/v2.1.0/NotOnlyTV-2.1.0.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download for Android TV</a>
+        <a class="btn ghost" href="#how">How it works</a>
+      </div>
+      <p class="meta" style="--d:7"><span class="tag now">Android TV, Google TV &amp; Fire TV</span><span class="tag soon">Mac, iPad &amp; iPhone coming</span></p>
+    </div>
+    <figure class="tvset" style="margin:0">
+      <div class="bezel">
+        <div class="screen" role="img" aria-label="Example of the NotOnlyTV Live TV screen, moving through made-up channels">
+          <div class="ui" data-ch="0" aria-hidden="true">
+            <div class="rail"><i></i><i class="on"></i><i></i><i></i><i></i></div>
+            <div class="cats"><p>Favorites</p><p>Recent</p><p class="on">All channels</p><p>Sports</p><p>News</p><p>Movies</p><p>Kids</p><p>Music</p><p>Docs</p></div>
+            <div class="list"><span class="hl"></span>
+              <p class="on"><b>101</b>Riverside One</p><p><b>102</b>Harbour News</p><p><b>103</b>Northline Sport</p><p><b>104</b>Kino Classic</p><p><b>105</b>Little Owls</p><p><b>106</b>Atlas Docs</p><p><b>107</b>Morning Table</p><p><b>108</b>Westfield Two</p>
+            </div>
+            <div class="pv">
+              <div class="pic"><span class="live">LIVE</span></div>
+              <span class="now swap">Now · 101 Riverside One</span>
+              <span class="title swap">Evening Edition</span>
+              <span class="bar"><i></i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="stand"></div>
+      <figcaption class="caption small">Example channels. NotOnlyTV doesn't provide channels.</figcaption>
+    </figure>
+  </div>
 </section>
-<section class="grid">
-<div class="card"><h3>Built for TV</h3><p>Clear focus, big text, every screen reachable with the D-pad.</p></div>
-<div class="card"><h3>Favorites in one press</h3><p>Hold OK on any channel to add it. Your list is one tab away.</p></div>
-<div class="card"><h3>Movies &amp; series</h3><p>Posters, plots and seasons. Pick up where you stopped with Continue watching.</p></div>
-<div class="card"><h3>TV guide &amp; reminders</h3><p>A full guide grid with catch-up. Set a reminder and never miss the start.</p></div>
-<div class="card"><h3>Your language</h3><p>Switch audio tracks and subtitles from the player.</p></div>
-<div class="card"><h3>Always connected</h3><p>Backup servers take over automatically if one goes down.</p></div>
+
+<section class="devices" id="devices" aria-labelledby="dev-title">
+  <div class="stage">
+    <div class="copy">
+      <h2 class="title" id="dev-title">One account.<br>Every screen.</h2>
+      <div class="step on" data-step="0">
+        <span class="tag now">Available now</span>
+        <h3>Android TV, Google TV and Fire TV</h3>
+        <p>Download the app from this site, sign in with a code, and watch. Full TV guide, catch-up, favourites and reminders.</p>
+        <a class="btn" data-apk href="https://github.com/Zureor/notonlytv-site/releases/download/v2.1.0/NotOnlyTV-2.1.0.apk">Download <small>v<span data-version>2.1.0</span> · APK</small></a>
+      </div>
+      <div class="step" data-step="1">
+        <span class="tag soon">Coming</span>
+        <h3>Mac</h3>
+        <p>The same channels, guide and favourites on your desktop. It signs in with a code, just like a TV.</p>
+      </div>
+      <div class="step" data-step="2">
+        <span class="tag soon">Coming</span>
+        <h3>iPad</h3>
+        <p>Live TV, movies and series by touch, on the same account as your TV.</p>
+      </div>
+      <div class="step" data-step="3">
+        <span class="tag soon">Coming</span>
+        <h3>iPhone</h3>
+        <p>Your channels in your pocket. No dates yet. Your account and IPTV login carry over.</p>
+      </div>
+      <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="box" aria-hidden="true">
+      <div class="device" id="device"><span class="stand-tv"></span><span class="stand-mac"></span></div>
+    </div>
+  </div>
 </section>
-<section id="install" class="doc">
-<h2>Install on Android TV / Google TV</h2>
-<ol>
-<li>On the TV, open <b>Settings → System → About</b> and press <b>Android TV OS build</b> 7 times to turn on developer options.</li>
-<li>Install the free <b>Downloader</b> app from the Play Store.</li>
-<li>In Downloader, allow it to install unknown apps when asked.</li>
-<li>Enter this site's address in Downloader and choose <b>Download for Android TV</b>.</li>
-<li><a href="signup.html">Create your NotOnlyTV account</a> and add your IPTV login on the account page.</li>
-<li>Open NotOnlyTV on the TV and enter the code it shows at <b>notonlytv.ev1shoaib.com/tv</b>.</li>
-</ol>
+
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <h2>Watching in three steps.</h2>
+      <p>No typing passwords with a remote. Your IPTV login lives in your account, and every TV signs in with a short code.</p>
+    </div>
+    <ol class="steps">
+      <li data-reveal style="--d:0">
+        <h3>Install the app</h3>
+        <p>NotOnlyTV comes from this website, not an app store. On the TV, the free Downloader app fetches it.</p>
+        <details>
+          <summary>On Android TV or Google TV</summary>
+          <ol>
+            <li>Open <b>Settings → System → About</b> and press <b>Android TV OS build</b> 7 times.</li>
+            <li>Install <b>Downloader</b> from the Play Store and let it install unknown apps.</li>
+            <li>In Downloader, enter <b>notonlytv.ev1shoaib.com</b> and choose <b>Download</b>.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>On Fire TV</summary>
+          <ol>
+            <li>Install <b>Downloader</b> from the Amazon Appstore.</li>
+            <li>Open <b>Settings → My Fire TV → Developer options → Install unknown apps</b> and turn on Downloader.</li>
+            <li>In Downloader, enter <b>notonlytv.ev1shoaib.com</b> and choose <b>Download</b>.</li>
+          </ol>
+        </details>
+      </li>
+      <li data-reveal style="--d:1">
+        <h3>Add your IPTV login</h3>
+        <p>Create a free NotOnlyTV account and add the username and password from your IPTV provider. The password is stored encrypted and only goes to your own TVs.</p>
+        <p class="more"><a class="btn ghost sm" href="signup.html">Create an account</a></p>
+      </li>
+      <li data-reveal style="--d:2">
+        <h3>Sign the TV in</h3>
+        <p>Open NotOnlyTV on the TV. It shows a code. Type it on this website and the TV signs in by itself.</p>
+        <div class="codebox"><span class="small">Example code</span><span class="code" id="typed" aria-label="K7QM-4XRB">K7QM-4XRB</span></div>
+        <p class="more"><a href="tv.html">Enter a TV code</a></p>
+      </li>
+    </ol>
+  </div>
 </section>
-<footer><a href="privacy.html">Privacy policy</a><a href="app-ads.txt">app-ads.txt</a> © 2026 NotOnlyTV</footer>
-</div>
+
+<section class="sec" id="plans" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <h2>Free. Premium when you want it.</h2>
+    </div>
+    <div class="plans">
+      <article class="plan" data-reveal style="--d:0">
+        <span class="tag now">Available now</span>
+        <h3>Free</h3>
+        <p class="big">$0</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Live TV, movies and series</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Full TV guide, catch-up and reminders</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Favourites on every TV</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>A small banner and short ads</li>
+        </ul>
+        <div class="bottom"><a class="btn" href="signup.html">Create a free account</a></div>
+      </article>
+      <article class="plan premium" data-reveal style="--d:1">
+        <span class="tag soon">Coming</span>
+        <h3>Premium</h3>
+        <p class="muted">No ads, on every screen signed in to your account. Paid in Bitcoin, on-chain or Lightning.</p>
+        <div class="prices">
+          <span><b>$1.99</b>a month</span><span><b>$10</b>a year</span><span><b>$35</b>once, for life</span>
+        </div>
+        <div class="bottom"><span class="small">Not on sale yet. Your free account can switch to Premium once it is.</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap" data-reveal>
+    <img src="img/owl-400.webp" alt="" width="400" height="400" loading="lazy">
+    <h2>Ready when your TV is.</h2>
+    <p>Free download for Android TV, Google TV and Fire TV.</p>
+    <div class="cta">
+      <a class="btn" data-apk href="https://github.com/Zureor/notonlytv-site/releases/download/v2.1.0/NotOnlyTV-2.1.0.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download <small>v<span data-version>2.1.0</span></small></a>
+      <a class="btn ghost" href="tv.html">Sign in a TV</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/owl-96.webp" alt="" width="34" height="34"><span>NotOnly<b>TV</b></span></a>
+    <nav aria-label="Footer"><a href="signin.html">Sign in</a><a href="signup.html">Create account</a><a href="tv.html">Sign in a TV</a><a href="privacy.html">Privacy</a><a href="app-ads.txt">app-ads.txt</a></nav>
+    <p class="note">© 2026 NotOnlyTV. NotOnlyTV is only a player. It doesn't provide channels; you need your own IPTV subscription.</p>
+  </div>
+</footer>
+<script src="js/home.js" defer></script>
 </body>
 </html>

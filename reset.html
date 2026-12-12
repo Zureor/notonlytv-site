@@ -2,22 +2,46 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>New password – NotOnlyTV</title>
+<title>Choose a new password – NotOnlyTV</title>
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="reset">
-<div class="wrap">
-<header><a class="logo" href="./">NotOnly<span>TV</span></a><nav><a href="account.html">Account</a><a href="tv.html">Sign in a TV</a></nav></header>
-<section class="doc form">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid" id="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/owl-96.webp" alt="" width="34" height="34"><span>NotOnly<b>TV</b></span></a>
+    <ul>
+      <li><a href="./#devices">Devices</a></li>
+      <li><a href="./#how">How it works</a></li>
+      <li><a href="./#plans">Plans</a></li>
+      <li><a href="account.html">Account</a></li>
+    </ul>
+    <a class="btn sm ghost" href="tv.html">Sign in a TV</a>
+  </div>
+</header>
+<main id="main" class="auth">
+  <div class="wrap">
+    <div>
 <h1>Choose a new password</h1>
 <form id="f" hidden>
 <label>New password <input id="pw" type="password" autocomplete="new-password" required minlength="8"></label>
-<button>Save password</button>
+<button class="btn">Save password</button>
 </form>
-<p id="msg" class="msg"></p>
-</section>
-<footer><a href="privacy.html">Privacy policy</a> © 2026 NotOnlyTV</footer>
-</div>
+<p id="msg" class="msg" role="status"></p>
+<div class="formlinks"><a href="signin.html">Ask for a new reset link</a></div>
+    </div>
+    <div class="art" aria-hidden="true"><img src="img/owl-400.webp" alt="" width="400" height="400"></div>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/owl-96.webp" alt="" width="34" height="34"><span>NotOnly<b>TV</b></span></a>
+    <nav aria-label="Footer"><a href="signin.html">Sign in</a><a href="signup.html">Create account</a><a href="tv.html">Sign in a TV</a><a href="privacy.html">Privacy</a><a href="app-ads.txt">app-ads.txt</a></nav>
+    <p class="note">© 2026 NotOnlyTV. NotOnlyTV is only a player. It doesn't provide channels; you need your own IPTV subscription.</p>
+  </div>
+</footer>
 <script type="module" src="js/pages.js"></script>
 </body>
 </html>
