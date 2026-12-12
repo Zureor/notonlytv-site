@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "2.1.0",
-  "apk": "https://github.com/Zureor/notonlytv-site/releases/download/v2.1.0/NotOnlyTV-2.1.0.apk",
-  "sha256": "fc46fab378a52a770a52054753658784895081db125b87962acb48e643de1cf2",
-  "notes": "New look for TV: menu rail, categories beside the channel list, now-playing preview. Channel and movie lists open instantly after the first load. Clearer loading and error messages."
+  "versionCode": 5,
+  "versionName": "2.1.1",
+  "apk": "https://github.com/Zureor/notonlytv-site/releases/download/v2.1.1/NotOnlyTV-2.1.1.apk",
+  "sha256": "4c85cd87f90bf313b462ddf9beb4b7f4924a918c2dd35bf68b7122a1ad469332",
+  "notes": "Ready for ads on the free plan (switched off for now). Fixes an ad label that could stay on screen after a video ad."
 }
