@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Account – NotOnlyTV</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="account">
+<div class="wrap">
+<header><a class="logo" href="./">NotOnly<span>TV</span></a><nav><a href="account.html">Account</a><a href="tv.html">Sign in a TV</a></nav></header>
+<section class="doc form">
+<h1>Your account</h1>
+<p id="msg" class="msg"></p>
+<div class="needs-account">
+<dl class="facts"><dt>Email</dt><dd id="email">…</dd><dt>Plan</dt><dd id="plan">…</dd><dt>IPTV login</dt><dd id="iptv">…</dd></dl>
+<p id="unverified" class="muted" hidden>We couldn't reach the provider to check this login. Your TV will check it when it signs in.</p>
+<h2>IPTV login</h2>
+<p class="muted">The username and password from your IPTV provider. Your password is stored encrypted and only sent to your own TVs.</p>
+<form id="f">
+<label>IPTV username <input id="iuser" autocomplete="off" required></label>
+<label>IPTV password <input id="ipass" type="password" autocomplete="off" required></label>
+<button>Save IPTV login</button>
+</form>
+<p id="imsg" class="msg"></p>
+<p><a href="tv.html">Sign in a TV</a> · <button type="button" id="signout" class="link">Sign out</button></p>
+</div>
+</section>
+<footer><a href="privacy.html">Privacy policy</a> © 2026 NotOnlyTV</footer>
+</div>
+<script type="module" src="js/pages.js"></script>
+</body>
+</html>

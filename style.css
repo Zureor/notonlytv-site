@@ -23,3 +23,17 @@ code{background:var(--panel);padding:2px 8px;border-radius:6px}
 .doc h2{margin-top:36px}
 footer{border-top:1px solid #1f2942;color:var(--muted);font-size:14px;padding:28px 0 48px}
 footer a{color:var(--muted);margin-right:18px}
+.form{max-width:440px}
+.form form{display:flex;flex-direction:column;gap:14px;margin:20px 0}
+.form label{display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:15px}
+.form input{font:inherit;color:var(--text);background:var(--panel);border:2px solid #22325a;border-radius:12px;padding:12px 14px}
+.form input:focus{outline:none;border-color:var(--red)}
+.form input.code{font-size:28px;letter-spacing:4px;text-transform:uppercase;text-align:center}
+.form button{font:inherit;font-weight:700;background:#fff;color:#0a0f1c;border:3px solid var(--red);border-radius:999px;padding:12px 24px;cursor:pointer}
+.form button:disabled{opacity:.6;cursor:default}
+.form button.link,button.link{background:none;border:none;color:var(--muted);text-decoration:underline;padding:0;font-weight:400;cursor:pointer;font:inherit}
+.msg{min-height:1.6em}.msg.err{color:#ff7b84}.msg.ok{color:#7be0a0}
+.muted{color:var(--muted)}
+.warn{color:#ffd27b;font-size:15px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 18px}.facts dt{color:var(--muted)}.facts dd{margin:0}
+[hidden]{display:none!important}
