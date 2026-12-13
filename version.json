@@ -6,10 +6,10 @@
   "notes": "Update prompts now show each time you open the app. Free plan: a short ad before each channel; Resume is a Premium feature.",
   "minVersionCode": 8,
   "mac": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "notes": "First Mac release: Live TV, guide, movies and series. Apple silicon and Intel.",
+    "versionCode": 2,
+    "versionName": "1.0.1",
+    "notes": "Updates now install inside the app. Apple silicon and Intel.",
     "minVersionCode": 0,
-    "dmg": "https://github.com/Zureor/notonlytv-site/releases/download/mac-v1.0.0/NotOnlyTV-1.0.0.dmg"
+    "dmg": "https://github.com/Zureor/notonlytv-site/releases/download/mac-v1.0.1/NotOnlyTV-1.0.1.dmg"
   }
 }

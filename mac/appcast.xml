@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>NotOnlyTV</title>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Sun, 13 Dec 2026 20:28:08 +0600</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Updates now install inside the app. Apple silicon and Intel.
+]]></description>
+            <enclosure url="https://github.com/Zureor/notonlytv-site/releases/download/mac-v1.0.1/NotOnlyTV-1.0.1.dmg" length="43006592" type="application/octet-stream" sparkle:edSignature="i0lcJHwj8JTEhKTfdXdla2a+4ntFwdEuBvCvLzfnQ2Ss+mZYMcNrp6iFzNRoB93SvuymA4QK8HBmLdWoBfc6Cg=="/>
+        </item>
+    </channel>
+</rss>
