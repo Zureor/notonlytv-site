@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "2.1.3",
-  "apk": "https://github.com/Zureor/notonlytv-site/releases/download/v2.1.3/NotOnlyTV-2.1.3.apk",
-  "sha256": "ecd43d425ca2954eada5ded64b89f9d9b971af58f2119bc67524be4ca744a838",
-  "notes": "Free plan: a short ad before each channel. Resume and Continue watching are now Premium features."
+  "versionCode": 8,
+  "versionName": "2.1.4",
+  "apk": "https://github.com/Zureor/notonlytv-site/releases/download/v2.1.4/NotOnlyTV-2.1.4.apk",
+  "sha256": "7b30e48404cdfc684d79b442aeaf37c0c5c32ac6707f3a77c1f32e8c828149a7",
+  "notes": "Update prompts now show each time you open the app. Free plan: a short ad before each channel; Resume is a Premium feature."
 }
