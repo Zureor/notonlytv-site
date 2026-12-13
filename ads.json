@@ -1,7 +1,14 @@
 {
-  "enabled": false,
-  "vastTagUrl": null,
+  "enabled": true,
+  "vastTagUrl": "https://notonlytv.ev1shoaib.com/ads/premium.xml",
   "bannerHtml": null,
   "videoAdIntervalMinutes": 30,
-  "bannerRefreshSeconds": 60
+  "bannerRefreshSeconds": 60,
+  "mac": {
+    "enabled": true,
+    "vastTagUrl": "https://notonlytv.ev1shoaib.com/ads/premium.xml",
+    "bannerHtml": null,
+    "videoAdIntervalMinutes": 30,
+    "bannerRefreshSeconds": 60
+  }
 }

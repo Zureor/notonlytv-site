@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="3.0">
+  <Ad id="notonlytv-premium-1">
+    <InLine>
+      <AdSystem>NotOnlyTV</AdSystem>
+      <Impression><![CDATA[https://notonlytv.ev1shoaib.com/ads/premium.jpg]]></Impression>
+      <AdTitle>NotOnlyTV Premium</AdTitle>
+      <Creatives>
+        <Creative id="premium-1" sequence="1">
+          <Linear skipoffset="00:00:05">
+            <Duration>00:00:18</Duration>
+            <VideoClicks>
+              <ClickThrough><![CDATA[https://notonlytv.ev1shoaib.com/#plans]]></ClickThrough>
+            </VideoClicks>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/mp4" width="1920" height="1080" bitrate="290"><![CDATA[https://notonlytv.ev1shoaib.com/ads/premium.mp4]]></MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>
