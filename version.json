@@ -3,5 +3,6 @@
   "versionName": "2.1.4",
   "apk": "https://github.com/Zureor/notonlytv-site/releases/download/v2.1.4/NotOnlyTV-2.1.4.apk",
   "sha256": "7b30e48404cdfc684d79b442aeaf37c0c5c32ac6707f3a77c1f32e8c828149a7",
-  "notes": "Update prompts now show each time you open the app. Free plan: a short ad before each channel; Resume is a Premium feature."
+  "notes": "Update prompts now show each time you open the app. Free plan: a short ad before each channel; Resume is a Premium feature.",
+  "minVersionCode": 8
 }
