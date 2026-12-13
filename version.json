@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "2.1.2",
-  "apk": "https://github.com/Zureor/notonlytv-site/releases/download/v2.1.2/NotOnlyTV-2.1.2.apk",
-  "sha256": "a0ea251363fe3ab1dc9f68cfa6510667699007461e6023aeb8b501e573d26b69",
-  "notes": "New look to match the Mac app: owl in the menu, Settings in cards, smoother posters. Premium now has no ads at all. Continue watching is a Premium feature."
+  "versionCode": 7,
+  "versionName": "2.1.3",
+  "apk": "https://github.com/Zureor/notonlytv-site/releases/download/v2.1.3/NotOnlyTV-2.1.3.apk",
+  "sha256": "ecd43d425ca2954eada5ded64b89f9d9b971af58f2119bc67524be4ca744a838",
+  "notes": "Free plan: a short ad before each channel. Resume and Continue watching are now Premium features."
 }
