@@ -1,0 +1,42 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:"/_next/static/chunks/3pys7xdkt97va.js"
+4:"/_next/static/chunks/0hjodn12wi2hv.js"
+5:"/_next/static/chunks/3klpjrbatppgm.js"
+6:"/_next/static/chunks/3so3n9njg-oqr.js"
+7:I[62836,["$2","$3","$4","$5","$6"],"Nav"]
+8:I[39756,["$2","$3","$4","$5","$6"],"default"]
+9:I[37457,["$2","$3","$4","$5","$6"],"default"]
+a:I[22016,["$2","$3","$4","$5","$6"],""]
+:HL["/_next/static/chunks/327l-1w5g3wj5.css","style"]
+:HL["/img/owl-96.webp","image"]
+f:X
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L14","p":"$@15","v":null,"s":"$f"}}]]
+10:[["children",{"s":"tv","h":96,"d":{"r":"$L11","p":"$@12","v":null,"s":"$f"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/327l-1w5g3wj5.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3pys7xdkt97va.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0hjodn12wi2hv.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3klpjrbatppgm.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/3so3n9njg-oqr.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L7",null,{}],["$","main",null,{"id":"main","children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"mt-32 border-t border-line","children":[["$","div",null,{"className":"mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-[1.4fr_repeat(4,1fr)]","children":[["$","div",null,{"className":"space-y-3","children":[["$","$La",null,{"href":"/","className":"flex items-center gap-2.5 text-[17px] font-semibold tracking-tight text-text","children":[["$","img",null,{"src":"/img/owl-96.webp","alt":"","width":30,"height":30,"className":"rounded-md"}],["$","span",null,{"children":["NotOnly",["$","span",null,{"className":"text-gold","children":"TV"}]]}]]}],["$","p",null,{"className":"max-w-xs text-sm text-text-3","children":"Only a player. NotOnlyTV doesn't provide channels; you need your own IPTV subscription."}]]}],[["$","nav","Product",{"aria-label":"Product","className":"space-y-3","children":[["$","h2",null,{"className":"text-sm font-medium text-text","children":"Product"}],["$","ul",null,{"className":"space-y-2","children":[["$","li","/#features",{"children":["$","$La",null,{"href":"/#features","className":"text-sm text-text-2 transition-colors hover:text-text","children":"Features"}]}],["$","li","/download",{"children":["$","$La",null,{"href":"/download","className":"text-sm text-text-2 transition-colors hover:text-text","children":"Download"}]}],["$","li","/pricing",{"children":["$","$La",null,{"href":"/pricing","className":"text-sm text-text-2 transition-colors hover:text-text","children":"Pricing"}]}]]}]]}],["$","nav","Account",{"aria-label":"Account","className":"space-y-3","children":[["$","h2",null,{"className":"text-sm font-medium text-text","children":"Account"}],["$","ul",null,{"className":"space-y-2","children":[["$","li","/signin",{"children":["$","$La",null,{"href":"/signin","className":"text-sm text-text-2 transition-colors hover:text-text","children":"Sign in"}]}],["$","li","/signup",{"children":["$","$La",null,{"href":"/signup","className":"text-sm text-text-2 transition-colors hover:text-text","children":"Create account"}]}],["$","li","/tv",{"children":["$","$La",null,{"href":"/tv","className":"text-sm text-text-2 transition-colors hover:text-text","children":"Sign in a TV"}]}]]}]]}],["$","nav","Support",{"aria-label":"Support","className":"space-y-3","children":[["$","h2",null,{"className":"text-sm font-medium text-text","children":"Support"}],["$","ul",null,{"className":"space-y-2","children":[["$","li","/help",{"children":["$","$La",null,{"href":"/help","className":"text-sm text-text-2 transition-colors hover:text-text","children":"Help"}]}],["$","li","mailto:notonlytv@ev1shoaib.com",{"children":"$Lb"}]]}]]}],"$Lc"]]}],"$Ld"]}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":"$L16","p":"$@17","v":null,"s":"$f"}},"u":"$@18","b":"bXTf2-MAEQuHgh3y0mtWa"}
+19:I[47257,["$2","$3","$4","$5","$6"],"ClientPageRoot"]
+1a:"/_next/static/chunks/2aqprj-i33xua.js"
+1b:I[40136,["$2","$3","$4","$5","$6","$1a"],"default"]
+1e:I[97367,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+1f:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[97367,["$2","$3","$4","$5","$6"],"$21"]
+23:"MetadataBoundary"
+24:I[97367,["$2","$3","$4","$5","$6"],"$23"]
+25:I[27201,["$2","$3","$4","$5","$6"],"IconMark"]
+b:["$","$La",null,{"href":"mailto:notonlytv@ev1shoaib.com","className":"text-sm text-text-2 transition-colors hover:text-text","children":"Contact"}]
+c:["$","nav","Legal",{"aria-label":"Legal","className":"space-y-3","children":[["$","h2",null,{"className":"text-sm font-medium text-text","children":"Legal"}],["$","ul",null,{"className":"space-y-2","children":[["$","li","/privacy",{"children":["$","$La",null,{"href":"/privacy","className":"text-sm text-text-2 transition-colors hover:text-text","children":"Privacy"}]}],["$","li","/terms",{"children":["$","$La",null,{"href":"/terms","className":"text-sm text-text-2 transition-colors hover:text-text","children":"Terms"}]}],["$","li","/refunds",{"children":["$","$La",null,{"href":"/refunds","className":"text-sm text-text-2 transition-colors hover:text-text","children":"Refunds"}]}]]}]]}]
+d:["$","div",null,{"className":"mx-auto max-w-6xl px-5 pb-10 text-xs text-text-3","children":"© 2026 NotOnlyTV"}]
+11:["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}]
+14:["$","$1","c",{"children":[["$","$L19",null,{"Component":"$1b","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@1c","$@1d"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/2aqprj-i33xua.js","async":true}]],["$","$L1e",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]]}]
+16:["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#14120F"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sign in a TV – NotOnlyTV"}],["$","meta","1",{"name":"description","content":"NotOnlyTV plays the live channels, movies and series from your IPTV subscription, with a full TV guide. For Android TV, Google TV, Fire TV and Mac."}],["$","link","2",{"rel":"icon","href":"/img/favicon-32.png"}],["$","link","3",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L25","4",{}]]}]}],null]}],null]}]
+1c:{}
+1d:"$14:props:children:0:props:serverProvidedParams:params"
+20:null
+18:true
+f:300
+f:C
+12:"$undefined"
+17:"$undefined"
+15:"$undefined"
+e:"$undefined"
