@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+
+Sitemap: https://notonlytv.ev1shoaib.com/sitemap.xml
