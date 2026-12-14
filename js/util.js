@@ -22,7 +22,7 @@ export function planLabel(premiumUntilIso, now) {
   return isLifetime(premiumUntilIso) ? "Premium for life" : `Premium until ${day(d)}`;
 }
 
-const PLAN_NAMES = { month: "1 month", year: "1 year", lifetime: "Lifetime" };
+const PLAN_NAMES = { month: "1 month", quarter: "3 months", year: "1 year", lifetime: "Lifetime" };
 
 /** One payment-history line: "12 Dec 2026 · 1 year · $10 · BTC". */
 export function paymentLine(p) {
