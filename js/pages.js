@@ -1,6 +1,6 @@
 // Account pages: one module, the page is chosen by <body data-page="…">.
 import { SUPABASE_ANON_KEY, SUPABASE_URL } from "./config.js";
-import { normalizeCode, passwordProblem, planLabel } from "./util.js";
+import { isLifetime, normalizeCode, passwordProblem, paymentLine, planLabel } from "./util.js";
 
 const $ = (id) => document.getElementById(id);
 const page = document.body.dataset.page;
@@ -106,7 +106,39 @@ async function main() {
     if (!requireSession()) return;
     $("email").textContent = session.user.email;
     const { data: prof } = await sb.from("profiles").select("premium_until").eq("id", session.user.id).maybeSingle();
-    $("plan").textContent = planLabel(prof?.premium_until ?? null, new Date());
+    const until = prof?.premium_until ?? null;
+    const label = planLabel(until, new Date());
+    $("plan").textContent = label;
+
+    // Premium: buy, or buy more time (stacks on the server); lifetime has nothing left to buy.
+    if (isLifetime(until)) {
+      $("buy").hidden = true;
+      $("premium-h").textContent = "Premium";
+      $("premium-intro").textContent = "You have Premium for life. Thank you!";
+    } else if (label !== "Free") {
+      $("premium-h").textContent = "Buy more time";
+    }
+    if (new URLSearchParams(location.search).get("paid") === "1") {
+      say("pmsg", "Thanks! Premium switches on once your payment is confirmed, usually within a few minutes. Reload this page to check.", true);
+    }
+    for (const b of $("buy").querySelectorAll("button")) {
+      b.addEventListener("click", async () => {
+        busy({ elements: $("buy").querySelectorAll("button") }, true);
+        say("pmsg", "Opening the payment page …", true);
+        const [r, err] = await fn(sb, "create-invoice", "POST", { plan: b.dataset.plan });
+        if (err || !r?.url?.startsWith("https://")) {
+          busy({ elements: $("buy").querySelectorAll("button") }, false);
+          return say("pmsg", err || "Something went wrong. Please try again.");
+        }
+        location.assign(r.url);
+      });
+    }
+    const { data: pays } = await sb.from("payments").select("paid_at, plan, price_usd, pay_currency")
+      .eq("status", "finished").order("paid_at", { ascending: false });
+    if (pays?.length) {
+      $("history").replaceChildren(...pays.map((p) => Object.assign(document.createElement("li"), { textContent: paymentLine(p) })));
+      $("history-box").hidden = false;
+    }
     const showIptv = (iptv) => {
       $("iptv").textContent = iptv ? `${iptv.username} · ${iptv.status}` : "Not added yet";
       $("unverified").hidden = iptv?.status !== "unverified";

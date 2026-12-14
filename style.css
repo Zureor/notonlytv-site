@@ -178,6 +178,11 @@ form .btn{align-self:flex-start;margin-top:6px}
 .facts dt{color:var(--text-3);font-size:14px}
 .facts dd{margin:0;overflow-wrap:anywhere}
 .auth h2{font-size:28px;margin:6px 0 10px}
+#premium{margin-bottom:40px}
+.buy{display:flex;flex-wrap:wrap;gap:12px}
+.auth h3{font-size:18px;letter-spacing:-.02em;margin:26px 0 10px}
+.history{list-style:none;margin:0;padding:0;color:var(--text-2);font-size:15px}
+.history li{padding:10px 0;border-bottom:1px solid var(--line)}
 
 /* privacy */
 .doc{padding:140px 0 100px}
