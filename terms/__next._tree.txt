@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/327l-1w5g3wj5.css","style"]
+:HL["/_next/static/chunks/22ratnctki9sm.css","style"]
 :HL["/img/owl-96.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"terms","h":96,"c":"$Q2"}]]
-0:{"b":"bXTf2-MAEQuHgh3y0mtWa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"osn2r66vnXx2O2dPpwCDg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
