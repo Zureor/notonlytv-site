@@ -11,5 +11,13 @@
     "notes": "Updates now install inside the app. Apple silicon and Intel.",
     "minVersionCode": 0,
     "dmg": "https://github.com/Zureor/notonlytv-site/releases/download/mac-v1.0.1/NotOnlyTV-1.0.1.dmg"
+  },
+  "windows": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "notes": "First Windows release.",
+    "minVersionCode": 0,
+    "exe": "https://github.com/Zureor/notonlytv-site/releases/download/win-v1.0.0/NotOnlyTV-Setup-1.0.0.exe",
+    "sha256": "f860ecbb9f3b6aa1946a6dec5aeef0cc68f93bc5e058ba16554746418427b494"
   }
 }
